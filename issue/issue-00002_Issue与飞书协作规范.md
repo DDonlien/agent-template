@@ -4,7 +4,7 @@ type: DOC
 status: done
 importance: p0
 emergency: p0
-updated-time: '2026-11-02T00:15:40+08:00'
+updated-time: '2026-12-13T14:42:15+08:00'
 updated-by: github.com/DDonlien
 created-time: '2026-10-28T08:17:50.265765+00:00'
 created-by:
@@ -58,7 +58,26 @@ tags:
 
 改名对照：[原文件名、UID 与新文件名](attachment/20261102-issue-filename-migration.csv)。参考原件、历史归档、测试 fixture 与构建副本没有作为活动 Issue 改名。本次没有执行 commit、push、submit、打包或发布。
 
+## Plane 待检查任务的截图与录屏
+
+App 项目中，Agent 完成的任务进入「待检查」时，须在对应工单评论中附上完成后的截图。涉及交互、流程或动画时附录屏，确认审核人能直接查看。详见 [Plane 追踪规范](../app-agent-template/AGENTS.md#plane-追踪规范)。
+
+## 需求原文
+
+> agents.md里增加一个规则：待检查的任务如果是agent完成的，把完成后的截图、录屏放到评论区让人可以直接审核；同步到template
+>
+> codex://threads/01a26e1b-4fe3-7e31-b94e-5ff2b8478773
+
 # Comments
+
+## 20261213-144215_Codex_GPT-6.3-ASTRA-HIGH-UNKNOWN
+**来自 Codex，模型：GPT-6.3-ASTRA-HIGH-UNKNOWN**
+
+元模板和 App 模板已补充待检查任务的截图、录屏及返工后补充材料的要求。已核对两份规则与必乐项目的正文一致，明确由审核人判断是否通过。模板仓库未提交或推送。
+
+> codex://threads/01a26e1b-4fe3-7e31-b94e-5ff2b8478773
+
+---
 
 ## 20261102-001540_Codex_GPT-6.1-SOL-MAX-UNKNOWN
 
