@@ -1,6 +1,6 @@
 # Agent Template 元模板协作规范
 
-版本：v2.6.0-261213-230452
+版本：v2.6.2-261223-202900
 
 本仓库维护 App 协作模板，并保留 Game 规范副本和初始化文件，供备用中转。用户最新明确要求优先于模板和历史资料。
 
@@ -10,6 +10,10 @@
 2. 初始化 App 使用 [`app-agent-template/`](app-agent-template/AGENTS.md)。FreshLi4 游戏规范从团队仓库 `game-home-repo` 的 `game-agent-template/AGENTS.md` 和 `game-agent-template/universe/AGENTS.md` 读取。[Game 备用模板](game-agent-template/AGENTS.md)保留原规范及初始化文件。
 3. 普通项目任务不自动检查或升级远端模板。维护本仓库时只检查当前工作副本与目标改动，不自动执行远端同步；分支 / worktree 的创建、切换和重定位均须明确授权。
 4. 默认不 commit、push、创建 PR 或执行其他提交 / 发布动作；单独的每日 commit 和手动 commit 流程不提供本任务授权。
+
+## 对话与规则沉淀
+
+只有用户要求持续性或触发性任务，或者明确要求创建话题，才创建消息平台话题；同一任务的后续成果只在原话题交付，其他情况直接回复原消息。共同规则及范围见 [App 模板的对话与话题管理](app-agent-template/AGENTS.md#对话与话题管理)，Game 标准同步遵循其权威来源。
 
 ## 仓库内容
 
