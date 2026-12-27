@@ -4,7 +4,7 @@ type: DOC
 status: done
 importance: p0
 emergency: p0
-updated-time: '2026-12-13T14:42:15+08:00'
+updated-time: '2026-12-26T12:45:55+08:00'
 updated-by: github.com/DDonlien
 created-time: '2026-10-28T08:17:50.265765+00:00'
 created-by:
@@ -68,7 +68,20 @@ App 项目中，Agent 完成的任务进入「待检查」时，须在对应工�
 >
 > codex://threads/01a26e1b-4fe3-7e31-b94e-5ff2b8478773
 
+## Plane 工单的交接和开工日期
+
+[分派与日期规则](../app-agent-template/AGENTS.md#plane-工单状态分派与开始日期)按下一步职责交接。待检查和被阻碍由实际审核或解阻的人接手，只有已安排重试时才留给 Agent。已完成保留最后有效分派人。首次开工按执行记录核实。
+
 # Comments
+
+## 20261226-124555_Codex_GPT-6.3-ASTRA-HIGH-UNKNOWN
+**来自 Codex，模型：GPT-6.3-ASTRA-HIGH-UNKNOWN**
+
+元模板、App 模板和 Game 备用模板已在本地同步。已检查各份规则正文一致，明确未开工不分派，进行中须有实际执行依据，交接时保留历史，历史缺项不能用建单日期代填。Git 差异检查通过，未提交或推送。
+
+> codex://threads/01a2b0a7-82c5-7a60-8aec-a9985b310f97
+
+---
 
 ## 20261213-144215_Codex_GPT-6.3-ASTRA-HIGH-UNKNOWN
 **来自 Codex，模型：GPT-6.3-ASTRA-HIGH-UNKNOWN**
