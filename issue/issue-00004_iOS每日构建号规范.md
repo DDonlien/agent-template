@@ -4,7 +4,7 @@ type: DOC
 status: 待验收
 importance:
 emergency:
-updated-time: '2027-01-03T00:55:48+08:00'
+updated-time: '2027-01-03T01:30:22+08:00'
 updated-by: github.com/DDonlien
 created-time: '2027-01-03T00:55:36+08:00'
 created-by: github.com/DDonlien
@@ -14,7 +14,8 @@ created-version:
 closed-version:
 estimated-workhour:
 actual-workhour:
-commit-related: []
+commit-related:
+  - 6992c5c4279fe2a320291b272e3fba0d0ba3bba6
 parent-issue: []
 feishu-record-id:
 feishu-record-url:
@@ -25,6 +26,8 @@ tags: [iOS, agent-template]
 # Description
 
 在 [App 标准模板](../app-agent-template/AGENTS.md#ios-每日构建号)中规定每款 iOS App 的每日构建号。沿用现有项目的计数方式，明确不同渠道如何接续序号，以及哪些操作沿用原号。
+
+App 内显示每日构建号时，月日段固定四位。例如 `27.103.1` 显示为 `27.0103.1`，原始构建号和旧版单段编号保持不变。
 
 ## 需求原文
 
@@ -40,7 +43,25 @@ tags: [iOS, agent-template]
 >
 > [Codex 对话](codex://threads/01a2c7c8-126c-79f3-be99-932d0be99120)
 
+> TestFlight 里，那我们所有 App 内的构建号显示都统一强制补齐四位吧
+>
+> AGENTS.MD文档也同步这个规范
+>
+> [Codex 对话](codex://threads/01a2c7c8-126c-79f3-be99-932d0be99120)
+
 # Comments
+
+## 20270103-013022_Codex_GPT-6.3-ASTRA-MEDIUM-UNKNOWN
+
+**来自 Codex Agent，模型：GPT-6.3-Astra-Medium**
+
+> 6992c5c4279fe2a320291b272e3fba0d0ba3bba6（上次构建号规范提交）
+
+App 标准模板已补充显示规则。已核对六个项目的 `AGENTS.md` 与 App 标准模板的每日构建号规则一致。
+
+> [Codex 对话](codex://threads/01a2c7c8-126c-79f3-be99-932d0be99120)
+
+---
 
 ## 20270103-005548_Codex_GPT-6.3-ASTRA-HIGH-UNKNOWN
 
